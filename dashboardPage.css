@@ -1,0 +1,100 @@
+.headerList {
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav-red {
+    background-color: #da251c;
+}
+
+.nav-darkblue {
+    background-color: #08315f;
+}
+
+.b-1-w {
+    border: 1px solid #fff;
+}
+
+.h20 {
+    height: 2px;
+}
+
+.card {
+    background-color: #fff;
+}
+
+a.my-2 {
+    color: #000;
+    text-decoration: none;
+}
+
+.lightGreen {
+    background-color: #3fbfb0;
+}
+
+.bglightgrey {
+    background-color: #808080;
+}
+
+.h10 {
+    height: 10px;
+}
+
+.marketValue {
+    background-color: #006eb9;
+}
+
+.gainloss {
+    background-color: #60c5de;
+}
+
+.totalInvestments {
+    background-color: #eee;
+}
+
+#transactnowmenu {
+    display: none;
+    color: #000;
+    text-decoration: none;
+}
+
+p a {
+    color:#000;
+    text-decoration: none;
+}
+
+.totalInvestmentsStyle {
+    border: 5px solid #016eb9;
+    height: 80%;
+    margin: 0% 5%;
+}
+.totalWithdrawlStyle {
+    border: 5px solid #f26c52;
+    height: 80%;
+    margin: 0% 5%;
+}
+.netSavingsStyle {
+    border: 5px solid #60c5de;
+    height: 80%;
+    margin: 0% 5%;
+}
+.investment {
+    color: #016eb9;
+}
+.withdrawl {
+    color: #f26c52;
+}
+
+.text-red {
+    color: #ff0000;
+}
+
+.navlinks {
+    text-decoration: none;
+    color: #fff;
+}
+
+.lightgrey {
+    background-color: #f6f6f6;
+}
